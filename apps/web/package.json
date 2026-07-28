@@ -33,7 +33,7 @@
     "@open-design/platform": "workspace:0.3.0",
     "@open-design/sidecar": "workspace:0.3.0",
     "@open-design/sidecar-proto": "workspace:0.3.0",
-    "next": "^16.2.4",
+    "next": "^16.2.11",
     "openai": "^6.35.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
@@ -43,7 +43,7 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.8"
+    "vitest": "^3.2.6"
   },
   "engines": {
     "node": "~24"
